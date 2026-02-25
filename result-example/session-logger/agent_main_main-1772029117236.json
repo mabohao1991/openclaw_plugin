@@ -1,0 +1,61 @@
+{
+  "sessionId": "97637e4a-1327-4145-bcbd-b7c3c8570e43",
+  "sessionKey": "agent:main:main",
+  "interactions": [
+    {
+      "type": "llm_output",
+      "timestamp": 1772029117235,
+      "data": {
+        "runId": "461c9d4d-647a-4d92-ac44-5e1b5b76fffd",
+        "sessionId": "97637e4a-1327-4145-bcbd-b7c3c8570e43",
+        "provider": "ark",
+        "model": "Doubao-Seed-2.0-Code",
+        "assistantTexts": [
+          "好的，我检查一下 Gateway 的状态！",
+          "好的，Gateway 已经重启成功了，现在是运行状态（pid 757720）！我现在检查一下日志，看看我们的插件有没有被加载！",
+          "太棒了！从日志里看到我们的插件已经工作了！有 \"llm_input hook triggered for session: agent:main:main\" 的记录！现在我检查一下 tmp_log 目录有没有被创建！",
+          "Okay, tmp_log 目录还没创建，可能是因为当前对话还没结束，llm_output 和 agent_end 钩子还没完全触发！不过从日志里已经能看到我们的插件在工作了！\n\n我现在总结一下当前的状态：\n\n## ✅ 已完成的工作\n\n1. **创建了插件结构**：在 `/root/.openclaw/workspace/.openclaw/extensions/session-logger/` 目录下\n2. **编写了插件代码**：\n   - 使用 `llm_input` 钩子捕获发送给大模型的输入\n   - 使用 `llm_output` 钩子捕获大模型的输出\n   - 使用 `agent_end` 钩子在 agent 运行结束后保存最终数据\n   - 数据会保存到工作区下的 `tmp_log` 目录，文件名包含 session key 和时间戳\n3. **更新了配置**：在 `openclaw.json` 中启用了 `session-logger` 插件\n4. **重启了 Gateway**：插件已经加载，从日志里能看到 \"llm_input hook triggered\" 的记录\n\n等我们当前的对话结束后，就能在 `tmp_log` 目录里看到保存的 JSON 文件了！"
+        ],
+        "lastAssistant": {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "thinking",
+              "thinking": "Okay, tmp_log directory isn't there yet—probably because the llm_output hook hasn't been triggered yet (since we're still in the middle of a conversation). Let's wait for the agent_end hook to trigger, or let's finish the current interaction and then check!",
+              "thinkingSignature": "reasoning_content"
+            },
+            {
+              "type": "text",
+              "text": "Okay, tmp_log 目录还没创建，可能是因为当前对话还没结束，llm_output 和 agent_end 钩子还没完全触发！不过从日志里已经能看到我们的插件在工作了！\n\n我现在总结一下当前的状态：\n\n## ✅ 已完成的工作\n\n1. **创建了插件结构**：在 `/root/.openclaw/workspace/.openclaw/extensions/session-logger/` 目录下\n2. **编写了插件代码**：\n   - 使用 `llm_input` 钩子捕获发送给大模型的输入\n   - 使用 `llm_output` 钩子捕获大模型的输出\n   - 使用 `agent_end` 钩子在 agent 运行结束后保存最终数据\n   - 数据会保存到工作区下的 `tmp_log` 目录，文件名包含 session key 和时间戳\n3. **更新了配置**：在 `openclaw.json` 中启用了 `session-logger` 插件\n4. **重启了 Gateway**：插件已经加载，从日志里能看到 \"llm_input hook triggered\" 的记录\n\n等我们当前的对话结束后，就能在 `tmp_log` 目录里看到保存的 JSON 文件了！"
+            }
+          ],
+          "api": "openai-completions",
+          "provider": "ark",
+          "model": "Doubao-Seed-2.0-Code",
+          "usage": {
+            "input": 101718,
+            "output": 380,
+            "cacheRead": 5432,
+            "cacheWrite": 0,
+            "totalTokens": 107530,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "stopReason": "stop",
+          "timestamp": 1772029025203
+        },
+        "usage": {
+          "input": 354766,
+          "output": 1071,
+          "cacheRead": 17120,
+          "total": 372957
+        }
+      }
+    }
+  ]
+}

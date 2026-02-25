@@ -1,0 +1,61 @@
+{
+  "sessionId": "97637e4a-1327-4145-bcbd-b7c3c8570e43",
+  "sessionKey": "agent:main:main",
+  "interactions": [
+    {
+      "type": "llm_output",
+      "timestamp": 1772030032954,
+      "data": {
+        "runId": "996308d3-864a-48ec-bdf4-f7883793d91e",
+        "sessionId": "97637e4a-1327-4145-bcbd-b7c3c8570e43",
+        "provider": "ark",
+        "model": "Doubao-Seed-2.0-Code",
+        "assistantTexts": [
+          "好的，我现在检查一下 tmp_log 目录！",
+          "Okay, tmp_log 还没创建，我检查一下 Gateway 的日志，看看我们的插件有没有报错！",
+          "Okay, I see the hooks are being triggered! Let's modify the plugin code to add better error handling and logging so we can see why tmp_log isn't being created!",
+          "Okay, now let's restart the Gateway for the plugin changes to take effect!"
+        ],
+        "lastAssistant": {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "thinking",
+              "thinking": "Okay, now we need to restart the Gateway for the plugin changes to take effect!",
+              "thinkingSignature": "reasoning_content"
+            },
+            {
+              "type": "text",
+              "text": "Okay, now let's restart the Gateway for the plugin changes to take effect!"
+            }
+          ],
+          "api": "openai-completions",
+          "provider": "ark",
+          "model": "Doubao-Seed-2.0-Code",
+          "usage": {
+            "input": 115169,
+            "output": 52,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 115221,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "stopReason": "stop",
+          "timestamp": 1772029949558
+        },
+        "usage": {
+          "input": 431090,
+          "output": 3090,
+          "cacheRead": 12200,
+          "total": 446380
+        }
+      }
+    }
+  ]
+}
