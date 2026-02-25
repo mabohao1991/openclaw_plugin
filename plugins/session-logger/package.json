@@ -1,0 +1,10 @@
+
+{
+  "name": "session-logger",
+  "version": "0.1.0",
+  "description": "Log OpenClaw session interactions to JSON files",
+  "main": "index.ts",
+  "keywords": ["openclaw", "plugin", "session", "logger"],
+  "author": "",
+  "license": "MIT"
+}

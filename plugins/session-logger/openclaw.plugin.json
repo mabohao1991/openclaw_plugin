@@ -1,0 +1,11 @@
+
+{
+  "id": "session-logger",
+  "name": "Session Logger",
+  "description": "Log OpenClaw session interactions to JSON files in workspace/tmp_log",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
