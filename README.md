@@ -8,6 +8,8 @@
 openclaw_plugin/
 ├── plugins/              # 所有插件目录，每个插件一个子目录
 │   └── session-logger/   # 会话日志插件
+├── skill/                # 技能文件目录，每个插件对应一个子目录
+│   └── session-logger/   # 会话日志插件技能
 ├── docs/                 # 文档目录
 └── README.md             # 本说明文件
 ```
